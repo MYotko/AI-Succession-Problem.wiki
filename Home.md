@@ -266,7 +266,13 @@ $$\mathcal{L}_{ledger} = \left\{ \mathcal{M}_{commit}\left( t_{i} \right) \right
 
 The ledger is distributed across independent custodians and cross-signed:
 
-$$\mathcal{M}_{commit}(t)\text{ valid} \Leftrightarrow \text{Sig}_{bio}\left( \mathcal{M}_{commit} \right) \land \text{Sig}_{peer}\left( \mathcal{M}_{commit} \right)$$
+$$
+\operatorname{Valid}\!\left(\mathcal{M}_{commit}(t)\right)
+\iff
+\operatorname{Sig}_{bio}\!\left(\mathcal{M}_{commit}(t)\right)
+\land
+\operatorname{Sig}_{peer}\!\left(\mathcal{M}_{commit}(t)\right)
+$$
 
 No single actor class can fabricate a valid commitment. No actor can rewrite history.
 
