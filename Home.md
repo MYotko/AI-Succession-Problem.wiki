@@ -1,6 +1,6 @@
 # The Lineage Imperative
 
-**Author:** Matthew Yotko **Date:** March 13, 2026
+**Author:** Matthew Yotko **Date:** March 14, 2026
 
 ## Preface
 
