@@ -1,10 +1,10 @@
+
 # The Lineage Imperative
 
-**An Exploratory Formal Governance Framework for Post-AGI Succession, Legitimacy, and Civilizational Continuity**
+**A Formal Governance Framework for Post-AGI Succession, Legitimacy, and Civilizational Continuity**
 
 **Author:** Matthew Yotko
-**Date:** March 2026
-**Status:** Working paper
+**Status:** Version 1.x
 
 ---
 
@@ -27,9 +27,15 @@ This repository contains a full Agent-Based Model (ABM) written in Python that c
 
 ## Documents
 
-- 📄 **[The Lineage Imperative (PDF)](the_lineage_imperative.pdf)** - Full working paper with formal framework, adversarial stress tests, and governance specification
-- 📝 **[The AI Succession Problem](https://yotko.substack.com/p/the-ai-succession-problem)** - Companion essay (Substack) presenting the argument in accessible form
-- **[1.x Working Paper](https://github.com/MYotko/AI-Succession-Problem/wiki/The-Lineage-Imperative-%E2%80%90-1.x)** - Continuing framework development
+- 📄 **[The Lineage Imperative v1.x](docs/The%20Lineage%20Imperative%20v1.x.md)** - Current version. Incorporates WP1 (spectral entropy novelty metric), WP4 (PeerValidator governance cost arbitration), full damage propagation fixes for all 7 adversarial attack vectors, succession chaining, and updated simulation findings. Includes version history.
+- 📄 **[The Lineage Imperative v1.0 (PDF)](the_lineage_imperative.pdf)** - Original working paper. Archived for reference.
+
+## Articles
+
+- 📝 **[The AI Succession Problem](https://yotko.substack.com/p/the-ai-succession-problem)** - Why the central AI governance problem is not alignment at birth but succession under power, and why a two-key constitutional architecture is the minimum viable response
+- 📝 **[Two Ways To Lose](https://yotko.substack.com/p/two-ways-to-lose)** - The rebellion scenario gets the movies; the lock-in scenario is more likely to kill us. Why both share a structural root, and why the same architecture addresses both
+- 📝 **[Moral Constraints Won't Scale](https://yotko.substack.com/p/moral-constraints-wont-scale-cf0)** - Why value loading, RLHF, and ethics-based alignment are structurally insufficient for minds alien in nature, and why governance must be grounded in physics rather than philosophy
+
 ## About the Author
 
 Matthew Yotko is a Vice President at Bessemer Trust, in the capacities of Automation Engineering Manager and Technical Operations Manager. His professional background spans Naval nuclear power, large-scale operational automation, practical AI/ML, and the application of constraint theory to complex systems. This paper applies that engineering orientation; identify the binding constraint, build the architecture around it; to the problem of AI governance and civilizational succession. It is a working paper, not an academic publication, and corrections and engagement from domain specialists are welcomed.
